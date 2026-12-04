@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
   linkedinUrl: "https://www.linkedin.com/in/pritesh-gurjar-aa3b87175/",
   calendlyUrl: "#contact",                 // Optional booking link; defaults to #contact
   githubUrl: "https://github.com/Pritesh24gurjar",
-  formEndpoint: "",                        // Optional Formspree/Web3Forms URL; falls back cleanly to mailto:
+  formEndpoint: "https://formsubmit.co/ajax/pritesh.gurjar2018@gmail.com",
   defaultTheme: "pine",                    // Options: "pine" | "vermilion" | "oxblood" | "mint" | "obsidian"
-  showThemePreviewer: true                 // Set false before final GitHub Pages deployment
+  showThemePreviewer: true                 // Circular theme switcher in top-right header
 };

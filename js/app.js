@@ -871,6 +871,13 @@ function initContactForm() {
     const company = form.elements.namedItem("company")?.value.trim() || "Not specified";
     const engagement = form.elements.namedItem("engagement")?.value || "End-to-End Project Delivery";
     const brief = form.elements.namedItem("brief")?.value.trim() || "";
+    const honey = form.elements.namedItem("_honey")?.value.trim() || "";
+
+    if (honey) {
+      form.reset();
+      showToast("Inquiry received. You will get a direct response within 1 business day.");
+      return;
+    }
 
     if (!name || !email || !brief) {
       showToast("Please complete your name, work email, and a brief project summary.", true);
@@ -886,15 +893,25 @@ function initContactForm() {
         const response = await fetch(SITE_CONFIG.formEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ name, email, company, engagement, brief })
+          body: JSON.stringify({
+            name,
+            email,
+            company,
+            engagement,
+            message: brief,
+            _subject: `[${engagement}] Project Inquiry from ${name} (${company})`,
+            _template: "table",
+            _captcha: "false"
+          })
         });
-        if (!response.ok) {
-          throw new Error("Submission failed");
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || data.success === "false" || data.success === false) {
+          throw new Error(data.message || "Submission failed");
         }
         form.reset();
-        showToast("Inquiry received. You will get a direct response within 1 business day.");
+        showToast("Inquiry sent! You will get a direct response within 1 business day.");
       } catch (_err) {
-        showToast(`Could not submit directly. Please email ${SITE_CONFIG.contactEmail} directly.`, true);
+        showToast(`Could not submit right now. Please email ${SITE_CONFIG.contactEmail} directly.`, true);
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;

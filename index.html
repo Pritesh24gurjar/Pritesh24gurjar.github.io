@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pritesh Gurjar — AI Application Engineering &amp; Cloud Data Consultancy</title>
+  <meta
+    name="description"
+    content="Independent AI Application Engineering & Cloud Data Consultancy led by Pritesh Gurjar. Production LLM agents, hybrid RAG, Apache Kafka/Spark pipelines, and GCP/AWS systems."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pritesh Gurjar — Production AI Agents &amp; Real-Time Data Systems" />
+  <meta
+    property="og:description"
+    content="Helping enterprises, healthcare teams, and high-growth startups architect resilient LLM agents, streaming Kafka/Spark pipelines, and cloud-native ML applications."
+  />
+  <meta name="theme-color" content="#0F241D" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. SIMPLE MINIMAL HEADER NAV BAR -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#top">Home</a>
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="#process">Process</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary header-cta" data-bind-href="calendlyUrl">Book a Consultation</a>
+
+        <!-- Circular Hover/Click Theme Switcher -->
+        <div class="theme-menu" id="theme-menu" hidden>
+          <button
+            type="button"
+            class="theme-orb-btn"
+            id="theme-orb-btn"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="theme-popover"
+            aria-label="Switch color theme"
+            title="Switch theme"
+          >
+            <span class="theme-orb-swatch" aria-hidden="true"></span>
+          </button>
+
+          <div class="theme-popover" id="theme-popover" role="menu" aria-label="Choose visual theme">
+            <span class="theme-popover-title">Themes</span>
+            <button type="button" role="menuitemradio" aria-checked="true" class="theme-option is-active" data-set-theme="pine">
+              <span class="swatch" style="background:#0F241D; box-shadow: inset 0 0 0 2.5px #D4F65B;"></span>
+              <span class="theme-option-label">Pine</span>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false" class="theme-option" data-set-theme="oxblood">
+              <span class="swatch" style="background:#3B0B18; box-shadow: inset 0 0 0 2.5px #F7C7D4;"></span>
+              <span class="theme-option-label">Oxblood</span>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false" class="theme-option" data-set-theme="vermilion">
+              <span class="swatch" style="background:#FF4500; box-shadow: inset 0 0 0 2.5px #F5F3EE;"></span>
+              <span class="theme-option-label">Vermilion</span>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false" class="theme-option" data-set-theme="mint">
+              <span class="swatch" style="background:#0A0B0D; box-shadow: inset 0 0 0 2.5px #2EE6A6;"></span>
+              <span class="theme-option-label">Carbon Mint</span>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false" class="theme-option" data-set-theme="obsidian">
+              <span class="swatch" style="background:#141312; box-shadow: inset 0 0 0 2.5px #F59E0B;"></span>
+              <span class="theme-option-label">Obsidian</span>
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#top">Home</a>
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="#process">Process</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-primary mobile-drawer-cta" data-bind-href="calendlyUrl">Book a Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. MONUMENTAL HERO + FULL-WIDTH INTERACTIVE ARCHITECTURE WORKBENCH -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-cursor-glow" aria-hidden="true"></div>
+      <div class="hero-cursor-grid" aria-hidden="true"></div>
+      <canvas id="hero-field-canvas" class="hero-field-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-stage">
+        <div class="hero-headline-wrap">
+          <h1 class="hero-title">Production AI Agents &amp; Real-Time Data Systems—Engineered to Ship.</h1>
+          <p class="hero-subheadline">
+            Principal-led architecture for LLM agents, streaming Kafka/Spark pipelines, and cloud-native ML software built to run reliably in production.
+          </p>
+          <div class="hero-action-row">
+            <a href="#contact" class="btn btn-primary btn-lg" data-bind-href="calendlyUrl">Schedule a Discovery Call</a>
+            <div class="hero-principal-sig">
+              <img
+                src="assets/pritesh-portrait.jpg"
+                alt="Pritesh Gurjar"
+                class="hero-avatar"
+                width="44"
+                height="44"
+              />
+              <div class="hero-sig-text">
+                <span class="hero-sig-name" data-bind="principalName">Pritesh Gurjar</span>
+                <span class="hero-availability" role="status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span data-bind="availabilityBadge">Accepting New Client Engagements · Q1 2027</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wide Interactive System Architecture Workbench -->
+        <div class="workbench" aria-label="Interactive system architecture workbench">
+          <div class="workbench-bar">
+            <div class="workbench-heading">
+              <span class="workbench-title" id="workbench-title">Enterprise AI Agent &amp; Hybrid RAG Pipeline</span>
+              <span class="workbench-subtitle" id="workbench-subtitle">
+                Click any architectural stage below to inspect routing rules, reliability guardrails, and production specs.
+              </span>
+            </div>
+
+            <div class="segmented-tabs" role="tablist" aria-label="Select reference architecture">
+              <button
+                type="button"
+                role="tab"
+                id="tab-ai-agent"
+                aria-selected="true"
+                aria-controls="workbench-canvas-panel"
+                class="segmented-tab is-active"
+                data-blueprint-tab="ai-agent"
+              >
+                AI Agent &amp; Hybrid RAG
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-telemetry"
+                aria-selected="false"
+                aria-controls="workbench-canvas-panel"
+                class="segmented-tab"
+                data-blueprint-tab="telemetry"
+              >
+                Streaming Telemetry
+              </button>
+            </div>
+          </div>
+
+          <div class="workbench-canvas-wrap" id="workbench-canvas-panel" role="tabpanel" aria-labelledby="tab-ai-agent">
+            <svg
+              id="workbench-svg"
+              class="workbench-svg"
+              viewBox="0 0 1030 256"
+              role="img"
+              aria-label="Interactive architecture topology diagram"
+            ></svg>
+            <div class="workbench-mobile-stages" id="workbench-mobile-stages" aria-label="Architecture stages"></div>
+          </div>
+
+          <!-- Live Node Spec Inspector -->
+          <div class="workbench-inspector" id="workbench-inspector" aria-live="polite">
+            <div class="inspector-item">
+              <span class="inspector-label">Selected Stage</span>
+              <span class="inspector-value" id="spec-role">Deterministic State &amp; Tool Orchestrator</span>
+            </div>
+            <div class="inspector-item">
+              <span class="inspector-label">Latency Profile</span>
+              <span class="inspector-value" id="spec-latency">Parallel async tool execution</span>
+            </div>
+            <div class="inspector-item">
+              <span class="inspector-label">Reliability Guardrails</span>
+              <span class="inspector-value" id="spec-resilience">Exponential backoff, model fallback routing, strict step budgets</span>
+            </div>
+            <div class="inspector-item">
+              <span class="inspector-label">Core Stack</span>
+              <span class="inspector-value mono-spec" id="spec-stack">Python · Vertex AI / LLM SDKs · Eval Harness</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CORE SERVICES — ASYMMETRIC EDITORIAL MATRIX -->
+    <section class="section section-surface" id="services">
+      <div class="container capabilities-layout">
+        <div class="capabilities-intro reveal">
+          <h2>Core Services</h2>
+          <p>
+            Focused engineering practices designed to take complex AI workflows and real-time data platforms from technical blueprint to resilient cloud production without agency bloat.
+          </p>
+          <a href="#work" class="inline-action-link">
+            Explore selected case studies
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="capabilities-matrix">
+          <article class="capability-cell reveal">
+            <h3>Enterprise AI Agents &amp; Hybrid RAG</h3>
+            <p>
+              Multi-tool agent workflows, retrieval-augmented generation, structured and unstructured search grounding, rate-limit resilience, and evaluation harnesses.
+            </p>
+            <span class="capability-stack">LLM Orchestration · Hybrid Search · MCP · Evals</span>
+          </article>
+
+          <article class="capability-cell reveal">
+            <h3>Real-Time Data &amp; Lakehouse Engineering</h3>
+            <p>
+              High-throughput Apache Kafka streaming, Apache Spark Bronze/Silver/Gold Medallion ETL, Airflow DAG orchestration, and AWS S3/Athena or GCP analytics.
+            </p>
+            <span class="capability-stack">Apache Kafka · Apache Spark · Airflow · AWS S3</span>
+          </article>
+
+          <article class="capability-cell reveal">
+            <h3>Applied ML, Vision &amp; Code Security</h3>
+            <p>
+              PyTorch and PyTorch Geometric Graph Neural Networks (GNNs), Generative AI (SDXL) pipelines, and computer vision models deployed as production services.
+            </p>
+            <span class="capability-stack">PyTorch Geometric · SDXL · YOLOv4 · Scikit-Learn</span>
+          </article>
+
+          <article class="capability-cell reveal">
+            <h3>Cloud Architecture &amp; Rapid MVP Delivery</h3>
+            <p>
+              Containerized Docker microservices, Terraform IaC, GCP Cloud Run and AWS infrastructure, CI/CD automation, and Flutter/MQTT dashboards.
+            </p>
+            <span class="capability-stack">GCP · AWS · Terraform · Docker · Flutter / MQTT</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SELECTED CASE STUDIES — EDITORIAL ARCHITECTURE SHOWCASE -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <h2>Selected Case Studies</h2>
+            <p class="section-intro">
+              Production architectures and applied research spanning clinical telemetry, enterprise AI routing, source-code security, and industrial IoT.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter case studies by domain" id="project-filters">
+            <button type="button" role="tab" aria-selected="true" class="filter-tab is-active" data-filter="All">All</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="AI & Agents">AI &amp; Agents</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="Data Engineering">Data Engineering</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="ML & Security">ML &amp; Security</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="IoT & Cloud">IoT &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="case-list" id="case-studies-grid" aria-live="polite">
+          <!-- Populated dynamically from js/projects.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW WE DELIVER — FULL-BLEED DEEP NAVY ENGINEERING BAND -->
+    <section class="section section-dark" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>How We Deliver</h2>
+          <p class="section-intro">
+            A predictable, principal-led engineering cadence built around clear architectural design, weekly working software, and clean long-term client ownership.
+          </p>
+        </div>
+
+        <ol class="process-rail">
+          <li class="process-phase reveal">
+            <div class="phase-top">
+              <span class="phase-num">01</span>
+              <span class="phase-window">Week 1</span>
+            </div>
+            <h3>Technical Discovery &amp; Architecture Blueprint</h3>
+            <p>
+              Audit data and cloud constraints, define measurable KPIs, and produce a clear technical design before writing production code.
+            </p>
+          </li>
+
+          <li class="process-phase reveal">
+            <div class="phase-top">
+              <span class="phase-num">02</span>
+              <span class="phase-window">Iterative Delivery</span>
+            </div>
+            <h3>Sprint-Based Production Engineering</h3>
+            <p>
+              Weekly working builds, containerized environments, automated unit and integration tests, and transparent progress demos.
+            </p>
+          </li>
+
+          <li class="process-phase reveal">
+            <div class="phase-top">
+              <span class="phase-num">03</span>
+              <span class="phase-window">Launch</span>
+            </div>
+            <h3>Cloud Deployment &amp; Clean Handoff</h3>
+            <p>
+              Full CI/CD setup, infrastructure-as-code, runbooks, and team enablement so your organization owns the system long-term.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. ENGAGEMENT MODELS — ARCHITECTURAL COMPARATIVE LEDGER -->
+    <section class="section section-surface" id="engagements">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Engagement Models</h2>
+          <p class="section-intro">
+            Structured contracting options matched to your team's stage, from rapid technical readiness reviews to full production delivery.
+          </p>
+        </div>
+
+        <div class="engagement-ledger">
+          <article class="ledger-col reveal">
+            <span class="ledger-cadence">1–2 Weeks · Fixed Scope</span>
+            <h3>Architecture &amp; AI Readiness Audit</h3>
+            <p>
+              Ideal for teams evaluating LLM agents, RAG, or data pipeline modernization. Deliverable: architecture spec, cost model, and implementation roadmap.
+            </p>
+            <a href="#contact" class="ledger-action" data-engagement="Architecture & AI Readiness Audit">
+              Request Audit Scope
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="ledger-col ledger-featured reveal">
+            <div class="ledger-featured-head">
+              <span class="ledger-cadence">4–12 Weeks · Milestone-Based</span>
+              <span class="ledger-recommend">Most Popular</span>
+            </div>
+            <h3>End-to-End Project Delivery</h3>
+            <p>
+              Full design, engineering, testing, and cloud deployment of a production AI agent, data pipeline, or ML application.
+            </p>
+            <a href="#contact" class="btn btn-primary ledger-btn" data-engagement="End-to-End Project Delivery">
+              Scope a Project
+            </a>
+          </article>
+
+          <article class="ledger-col reveal">
+            <span class="ledger-cadence">Monthly Retainer</span>
+            <h3>Fractional AI &amp; Data Engineering</h3>
+            <p>
+              Ongoing principal-level engineering, cloud optimization, model lifecycle management, and rapid prototyping embedded alongside your team.
+            </p>
+            <a href="#contact" class="ledger-action" data-engagement="Fractional AI & Data Engineering">
+              Discuss Retainer
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ABOUT THE PRINCIPAL & TECHNOLOGY SPECIFICATION -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-bio reveal">
+          <div class="about-header-portrait">
+            <figure class="portrait-frame">
+              <img
+                src="assets/pritesh-portrait.jpg"
+                alt="Portrait of Pritesh Gurjar, Principal AI and Data Systems Engineer"
+                class="principal-portrait"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <h2>About the Principal</h2>
+              <p class="principal-byline">
+                <strong data-bind="principalName">Pritesh Gurjar</strong><br />
+                <span data-bind="principalTitle">Principal AI &amp; Data Systems Engineer</span>
+              </p>
+            </div>
+          </div>
+          <p>
+            Based in Cleveland, OH and collaborating remotely across the US and globally, I build production AI systems, real-time streaming pipelines, and applied machine learning software for enterprises, healthcare teams, and founders.
+          </p>
+          <p>
+            Every engagement is principal-led from architecture specification through cloud handoff. You work directly with the engineer writing the production code and owning system reliability, with zero junior delegation or account-management layers.
+          </p>
+          <p class="about-location" data-bind="location">Cleveland, OH · Remote (US &amp; Global)</p>
+        </div>
+
+        <div class="spec-table reveal" aria-label="Technology Stack Specification">
+          <div class="spec-row">
+            <h3 class="spec-key">AI &amp; LLM Systems</h3>
+            <p class="spec-val">Multi-Tool Agents, Hybrid RAG, Vertex AI, PyTorch, PyTorch Geometric, Stable Diffusion XL (SDXL), YOLOv4, Scikit-Learn, MCP Integrations</p>
+          </div>
+          <div class="spec-row">
+            <h3 class="spec-key">Data &amp; Streaming</h3>
+            <p class="spec-val">Apache Kafka, Apache Spark, Apache Airflow, Medallion Lakehouse ETL, AWS S3, AWS Athena, SQL, Streaming Anomaly Detection</p>
+          </div>
+          <div class="spec-row">
+            <h3 class="spec-key">Cloud &amp; DevOps</h3>
+            <p class="spec-val">Google Cloud Platform (GCP), AWS, Cloud Run, Docker, Docker Compose, Terraform (IaC), GitHub Actions CI/CD, SLURM GPU</p>
+          </div>
+          <div class="spec-row">
+            <h3 class="spec-key">Languages &amp; Apps</h3>
+            <p class="spec-val">Python, SQL, Dart, Flutter, Flask, MQTT (SSL/TLS &amp; WS/WSS), Bash, PowerShell, HCL</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONSULTATION & CONTACT SECTION (EXECUTIVE DARK NAVY CALLOUT) -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <h2>Have a complex AI or data engineering project?</h2>
+            <p class="contact-lead">
+              Share your system goals, constraints, and timeline. You will receive a direct technical response from <span data-bind="principalName">Pritesh Gurjar</span> within 1 business day.
+            </p>
+
+            <dl class="contact-details">
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:pritesh.gurjar2018@gmail.com" data-bind-email="contactEmail">pritesh.gurjar2018@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd data-bind="location">Cleveland, OH · Remote (US &amp; Global)</dd>
+              </div>
+              <div>
+                <dt>Response SLA</dt>
+                <dd>Direct response within 1 business day.</dd>
+              </div>
+            </dl>
+
+            <div class="contact-links">
+              <a href="https://github.com/Pritesh24gurjar" target="_blank" rel="noopener noreferrer" data-bind-href="githubUrl" class="contact-social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-bind-href="linkedinUrl" class="contact-social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="client-name">Name</label>
+                <input id="client-name" name="name" type="text" required autocomplete="name" placeholder="Jordan Taylor" />
+              </div>
+              <div class="form-field">
+                <label for="client-email">Work Email</label>
+                <input id="client-email" name="email" type="email" required autocomplete="email" placeholder="jordan@company.com" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="client-company">Company / Organization</label>
+                <input id="client-company" name="company" type="text" autocomplete="organization" placeholder="Acme Health Systems" />
+              </div>
+              <div class="form-field">
+                <label for="engagement-type">Engagement Type</label>
+                <select id="engagement-type" name="engagement">
+                  <option value="End-to-End Project Delivery">End-to-End Project Delivery</option>
+                  <option value="Architecture & AI Readiness Audit">Architecture &amp; AI Readiness Audit</option>
+                  <option value="Fractional AI & Data Engineering">Fractional AI &amp; Data Engineering</option>
+                  <option value="Technical Consultation">General Technical Consultation</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="project-brief">Project Brief</label>
+              <textarea
+                id="project-brief"
+                name="brief"
+                rows="4"
+                required
+                placeholder="Describe your system goals, current stack, and target timeline..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg form-submit" id="contact-submit-btn">
+              Send Project Inquiry
+            </button>
+
+            <div class="form-toast" id="form-toast" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. MINIMAL CORPORATE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div>
+          <p class="footer-copyright">
+            &copy; <span id="copyright-year">2026</span> <span data-bind="brandName">Pritesh Gurjar</span>. All rights reserved.
+          </p>
+          <p class="footer-note">Built for speed &amp; clarity.</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="#process">Process</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://github.com/Pritesh24gurjar" target="_blank" rel="noopener noreferrer" data-bind-href="githubUrl" aria-label="GitHub profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-bind-href="linkedinUrl" aria-label="LinkedIn profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARCHITECTURE DETAIL MODAL -->
+  <div
+    class="modal-backdrop"
+    id="architecture-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <p class="modal-category" id="modal-category"></p>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close architecture modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
